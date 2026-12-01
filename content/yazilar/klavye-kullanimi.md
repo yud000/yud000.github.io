@@ -6,7 +6,7 @@ tags = ['klavye']
 teaser = "10 parmak klavye yazımına alışma süreci"
 +++
 
-# Bakmadan Yazmanın Temeli: Klavyeyi Tanımak
+Bakmadan Yazmanın Temeli: Klavyeyi Tanımak
 
 Günümüzde bilgisayar kullanırken en sık kullandığımız araçlardan biri klavyedir. Ders çalışırken, araştırma yaparken, ödev hazırlarken ya da günlük işlerimizi yaparken sürekli klavyeden yararlanıyoruz. Ancak on parmak çalışmalarına başladığımda, klavyeyi kullandığımı düşünsem de aslında onu yeterince tanımadığımı fark ettim. Bakmadan yazabilmenin sadece pratik yapmakla değil, klavyenin yapısını ve özelliklerini öğrenmekle de ilgili olduğunu gördüm.
 
