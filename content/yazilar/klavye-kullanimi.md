@@ -6,34 +6,18 @@ tags = ['klavye']
 teaser = "10 parmak klavye yazımına alışma süreci"
 +++
 
-Fare kullanımı basit ve efektif gözükür. Yalnızca birkaç saniyemizi aldığından insan zihnine zaman alan, akışı bozan ve hatta odağın dağılmasına neden olacak bir şey gibi gözükmez.  
-Fakat maalesef günde yüzlerce, belki binlerce kez tekrarlanır ve farketmesek de bizi oldukça yavaşlatır.  
+# Bakmadan Yazmanın Temeli: Klavyeyi Tanımak
 
-Oysa kısayolları kullandığımızda -başlarda her ne kadar "gereksiz" ve "zahmetli" gözükse de- işleri çok daha kolay ve hızlı halletmemize yardımcı olurlar. Hatta alıştıktan, ve kas hafızamıza yerleştikten sonra düşünmeden yapmaya başlarız. Ve bu bizi oldukça hızlandırır. 
+Günümüzde bilgisayar kullanırken en sık kullandığımız araçlardan biri klavyedir. Ders çalışırken, araştırma yaparken, ödev hazırlarken ya da günlük işlerimizi yaparken sürekli klavyeden yararlanıyoruz. Ancak on parmak çalışmalarına başladığımda, klavyeyi kullandığımı düşünsem de aslında onu yeterince tanımadığımı fark ettim. Bakmadan yazabilmenin sadece pratik yapmakla değil, klavyenin yapısını ve özelliklerini öğrenmekle de ilgili olduğunu gördüm.
 
-Gündelik kullanımda hemen herkesin işine yarayabilecek ve öğrenmesi kolay kısayollardan birkaçı şunlardır;
+Öğrendiğim ilk şeylerden biri, klavyedeki **F ve J tuşlarının üzerindeki küçük çentiklerin** ne işe yaradığı oldu. Daha önce dikkat etmediğim bu çentikler aslında işaret parmaklarının doğru başlangıç noktasını bulması için tasarlanmış. On parmak tekniğinde sol işaret parmağı F tuşuna, sağ işaret parmağı ise J tuşuna yerleştiriliyor. Eğer siz de şu an parmaklarınızı bu tuşların üzerine koyarsanız çentikleri hissedebilirsiniz. Bu sayede ellerinizin konumunu klavyeye bakmadan bulmanız kolaylaşıyor.
 
-Tarayıcıda:
+Bu süreçte klavyelerin farklı türleri olduğunu da öğrendim. Günlük hayatta en çok karşılaştığımız türler **Q ve F klavyeler**. Q klavye yaygın olarak kullanılırken, F klavye Türkçedeki harflerin kullanım sıklığı dikkate alınarak geliştirilmiş. Ayrıca mekanik ve membran gibi farklı klavye çeşitleri de bulunuyor. Her klavyenin tuş hissi farklı olsa da temel kullanım mantığı aynı şekilde çalışıyor.
 
-- `Ctrl+T`: yeni bir sekme (Tab) açar
-- `Ctrl+W`: mevcut sekmeyi kapatır
-- `Ctrl+Shift+T`: kapatılan bir önceki sekmeyi geri açar
-- `Ctrl+L`: adres çubuğuna odaklanır ve doğrudan yazıp aramanızı sağlar (location'ın L'si: adres, konum)
-- `Ctrl+F`: mevcut sayfa içinde metin aramanızı sağlar (Find'ı F'si; bulmak)
-- `Ctrl+Tab` : sekmeler arasında sağa doğru geçiş yapmanızı sağlar
-- `Ctrl+Shift+Tab` : sekmeler arasında sola doğru geçiş yapmanızı sağlar
-- `ö` : hemen herkesin kullandığı youtube'da arama çubuğuna odaklanır
-- `Ctrl+Enter` : tarayıcıya yazdığınız adresin sonuna `.com` ekleyip adrese doğrudan gider (çoğu kişi gibi youtube diye aratıp google'a, oradan fareyle linke tıklayıp girmekle uğraşıyorsanız aklınızda bulunsun)
+On parmak tekniğinde beni en çok şaşırtan şey, her parmağın belirli tuşlardan sorumlu olmasıydı. Sol el A, S, D ve F tuşları üzerinde; sağ el ise J, K, L ve Ş tuşları üzerinde konumlanıyor. Başparmaklar da boşluk tuşunun üzerinde bekliyor. İlk başlarda sürekli klavyeye bakma ihtiyacı hissediyordum ve oldukça yavaş yazıyordum. Ancak çalışmalarda önce hıza değil, doğru parmak yerleşimine odaklandım. Zamanla parmaklarımın hangi tuşa gitmesi gerektiğini ezberlediğini ve klavyeye daha az bakmaya başladığımı fark ettim.
 
-Genel:
+On parmak çalışırken dikkatimi çeken bir diğer konu da **tuş vuruşları** oldu. Başlarda sadece hızlı yazmaya odaklanıyordum, ancak zamanla doğru ve kontrollü tuş vuruşlarının daha önemli olduğunu fark ettim. Ortalama 5 harfli bir kelime yazmak için yaklaşık 5-6 tuş vuruşu gerekiyor. Bu yüzden on parmak yazmada sadece hız değil, ritim ve odak da önem taşıyor. Ben de ekrana odaklandığımda daha az hata yaptığımı ve parmaklarımın zamanla tuşların yerini ezberlediğini gördüm.
 
-- `Alt+Tab`: pencereler arasında geç
-- `Ctrl+Z`: geri al
-- `Ctrl+C/V` : çoğu kişi bilir, seçili metini kopyalamaya(c) ve yapıştırmaya(v) yarar
-- `Windows+1/2/3` : windows'da görev çubuğuna sabitlenmiş uygulamaları açmaya yarar
-- `Windows+Shift+S` : Ekran görüntüsü alma aracını getirir (alınan görüntüyü kaydetmeksizin ctrl+v ile yapıştırabilirsiniz)
+Klavyede çalışırken bazı kısayolların hayatı ne kadar kolaylaştırdığını da fark ettim. Özellikle **Ctrl + C** ile kopyalama, **Ctrl + V** ile yapıştırma ve **Ctrl + Z** ile geri alma işlemlerini sık kullanmaya başladım. Bu kısayollar sayesinde işlemleri daha hızlı yapabiliyor ve fareye daha az ihtiyaç duyuyorum.
 
-Alt alta bu şekil liselendiğinde göze ezberlenmesi gereken, "zahmetli" bir şey gibi gözüküyor olabilir.  
-Elbette kısayollar bunlardan ibaret değil, yüzlerce kısayol var. Ve bunlara karşın kısayollar ezberlenen şeyler değil, kullanılarak kas hafızasına alınan yardımcılardır. Haliyle akılda kalması ezberlemekle değil kullanmakla mümkündür  
-
-ctrl + t, `youtube` ctrl+enter.. deneyin :)
+Sonuç olarak bu süreç bana bakmadan yazmanın sadece hızlı yazmak anlamına gelmediğini gösterdi. Klavyeyi tanımak, doğru parmak yerleşimini öğrenmek ve tuşlara doğru şekilde basmak en az hız kadar önemli. Benim için en büyük kazanım ise artık sürekli klavyeye bakmak yerine dikkatimi ekrana verebilmek ve yazarken kendimi daha rahat hissetmek oldu.
