@@ -717,7 +717,7 @@ video {
 
 .border-white {
   --tw-border-opacity: 1;
-  border-color: rgb(255 255 255 / var(--tw-border-opacity, 1));
+  border-color: var(--yazi, #ffffff);
 }
 
 .p-0 {
@@ -791,17 +791,17 @@ video {
 
 .text-gray-300 {
   --tw-text-opacity: 1;
-  color: rgb(209 213 219 / var(--tw-text-opacity, 1));
+  color: var(--gri-acik, rgb(209 213 219));
 }
 
 .text-gray-400 {
   --tw-text-opacity: 1;
-  color: rgb(156 163 175 / var(--tw-text-opacity, 1));
+  color: var(--gri-orta, rgb(156 163 175));
 }
 
 .text-white {
   --tw-text-opacity: 1;
-  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+  color: var(--yazi, #ffffff);
 }
 
 .underline {
@@ -819,11 +819,11 @@ video {
 }
 
 html {
-  background-color: #111111;
+  background-color: var(--zemin, #111111);
 }
 
 body {
-  color: #ffffff;
+  color: var(--yazi, #ffffff);
   font-family: 'Fira Code', monospace;
   line-height: 2.0;
   margin: 0;
@@ -840,13 +840,13 @@ footer {
 }
 
 a {
-  color: #ffffff;
+  color: var(--yazi, #ffffff);
   text-decoration: none;
   transition: all 0.3s ease;
 }
 
 a:hover:not(.block):not(.not-prose) {
-  color: #fb2c36;
+  color: var(--vurgu, #fb2c36);
 }
 
 p a,
@@ -870,24 +870,24 @@ p {
 }
 
 blockquote {
-  border-left: 2px solid #ffffff;
+  border-left: 2px solid var(--yazi, #ffffff);
   padding-left: 1.5rem;
   margin-left: 0;
   margin-bottom: 1rem;
   font-style: italic;
-  color: #ffffff;
+  color: var(--yazi, #ffffff);
 }
 
 h1 {
   font-size: 28px;
   font-weight: bold;
-  color: #ffffff;
+  color: var(--yazi, #ffffff);
 }
 
 h2 {
   font-size: 18px;
   font-weight: bold;
-  color: #ffffff;
+  color: var(--yazi, #ffffff);
   margin-bottom: 0.5rem;
   margin-top: 0.5rem;
 }
@@ -903,7 +903,7 @@ h2 {
 h3 {
   font-size: 16px;
   font-weight: bold;
-  color: #ffffff;
+  color: var(--yazi, #ffffff);
   margin-top: 0.5rem;
   margin-bottom: 0.5rem;
 }
@@ -911,7 +911,7 @@ h3 {
 h4 {
   font-size: 14px;
   font-weight: bold;
-  color: #ffffff;
+  color: var(--yazi, #ffffff);
   margin-top: 0.5rem;
   margin-bottom: 0.5rem;
 }
@@ -919,7 +919,7 @@ h4 {
 h5 {
   font-size: 12px;
   font-weight: bold;
-  color: #ffffff;
+  color: var(--yazi, #ffffff);
   margin-top: 0.5rem;
   margin-bottom: 0.5rem;
 }
@@ -927,7 +927,7 @@ h5 {
 h6 {
   font-size: 10px;
   font-weight: bold;
-  color: #ffffff;
+  color: var(--yazi, #ffffff);
   margin-top: 0.5rem;
   margin-bottom: 0.5rem;
 }
@@ -936,7 +936,7 @@ hr {
   margin-top: 2rem;
   margin-bottom: 2rem;
   border: none;
-  border-top: 1px solid #333333;
+  border-top: 1px solid var(--cizgi, #333333);
   background: none;
 }
 
@@ -959,15 +959,15 @@ input[type="checkbox"] {
           appearance: none;
   width: 14px;
   height: 14px;
-  border: 1px solid #ffffff;
+  border: 1px solid var(--yazi, #ffffff);
   margin-right: 6px;
   vertical-align: middle;
   cursor: pointer;
 }
 
 input[type="checkbox"]:checked {
-  background-color: #fb2c36;
-  border-color: #fb2c36;
+  background-color: var(--vurgu, #fb2c36);
+  border-color: var(--vurgu, #fb2c36);
 }
 
 input[type="email"] {
@@ -992,7 +992,7 @@ ul li::before {
   top: 1em;
   width: 6px;
   height: 6px;
-  background-color: #fb2c36;
+  background-color: var(--vurgu, #fb2c36);
 }
 
 /* hides bullets for checkbox lists */
@@ -1029,17 +1029,17 @@ nav a {
 }
 
 nav a:hover {
-  color: #fb2c36;
+  color: var(--vurgu, #fb2c36);
 }
 
 .hover\:border-red-500:hover {
   --tw-border-opacity: 1;
-  border-color: rgb(251 44 54 / var(--tw-border-opacity, 1));
+  border-color: var(--vurgu, #fb2c36);
 }
 
 .hover\:border-white:hover {
   --tw-border-opacity: 1;
-  border-color: rgb(255 255 255 / var(--tw-border-opacity, 1));
+  border-color: var(--yazi, #ffffff);
 }
 
 .focus\:outline-none:focus {

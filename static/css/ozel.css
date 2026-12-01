@@ -26,11 +26,38 @@
 }
 
 :root {
+  color-scheme: dark;
   --vurgu: #fb2c36;   /* kırmızı: hover, imleç, süsler */
+  --yazi: #ffffff;    /* ana yazı ve çerçeve rengi */
   --soluk: #6b6b6b;   /* ikincil yazı */
   --cizgi: #333333;   /* ince çizgiler */
   --zemin: #111111;   /* sayfa arka planı */
   --yuzey: #171717;   /* kart hover zemini */
+  --gri-acik: #d1d5db;
+  --gri-orta: #9ca3af;
+  /* ASCII avatar renkleri */
+  --av-c: #ececec;
+  --av-e: #8a8a8a;
+  --av-d: #2c2c2c;
+  --av-b: #4d4d4d;
+}
+
+/* ---------- Aydınlık tema ----------
+   <html data-theme="light"> olunca yukarıdaki değerler ezilir. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --vurgu: #dc2626;
+  --yazi: #111111;
+  --soluk: #666666;
+  --cizgi: #d4d4d4;
+  --zemin: #fafafa;
+  --yuzey: #eeeeee;
+  --gri-acik: #444444;
+  --gri-orta: #666666;
+  --av-c: #1a1a1a;
+  --av-e: #666666;
+  --av-d: #dddddd;
+  --av-b: #bbbbbb;
 }
 
 /* sabit başlıkta #bölüm bağlantıları başlığın altında kalmasın */
@@ -85,7 +112,7 @@ nav a.aktif::before {
   display: flex;
   align-items: center;
   gap: 2rem;
-  border: 1px solid #ffffff;
+  border: 1px solid var(--yazi);
   padding: 2rem 1.5rem 1.5rem;
   margin-top: 0.5rem;
 }
@@ -114,10 +141,10 @@ nav a.aktif::before {
   user-select: none;
 }
 
-.ana-avatar pre .c { color: #ececec; }          /* siluet çekirdek */
-.ana-avatar pre .e { color: #8a8a8a; }          /* siluet kenar */
-.ana-avatar pre .d { color: #2c2c2c; }          /* arka plan, sönük */
-.ana-avatar pre .b { color: #4d4d4d; }          /* arka plan, biraz parlak */
+.ana-avatar pre .c { color: var(--av-c); }          /* siluet çekirdek */
+.ana-avatar pre .e { color: var(--av-e); }          /* siluet kenar */
+.ana-avatar pre .d { color: var(--av-d); }          /* arka plan, sönük */
+.ana-avatar pre .b { color: var(--av-b); }          /* arka plan, biraz parlak */
 .ana-avatar pre .r { color: var(--vurgu); }     /* arka plan, kırmızı vurgu */
 
 .avatar-foto {
@@ -125,7 +152,7 @@ nav a.aktif::before {
   width: 160px;
   height: 160px;
   object-fit: cover;
-  border: 1px solid #ffffff;
+  border: 1px solid var(--yazi);
   filter: grayscale(1) contrast(1.05);
 }
 
@@ -259,3 +286,25 @@ main time::after  { content: "]"; }
   gap: 0.25rem;
   color: var(--soluk);
 }
+
+/* ---------- Tema düğmesi ---------- */
+#theme {
+  margin-left: auto;
+  background: none;
+  border: 1px solid var(--cizgi);
+  color: var(--soluk);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.7;
+  padding: 0 0.8rem;
+  cursor: pointer;
+}
+
+#theme:hover {
+  border-color: var(--vurgu);
+  color: var(--yazi);
+}
+
+#theme .t-light { display: none; }
+:root[data-theme="light"] #theme .t-dark  { display: none; }
+:root[data-theme="light"] #theme .t-light { display: inline; }
