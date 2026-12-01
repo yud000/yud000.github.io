@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Klavye on Yusuf D.</title>
+		<link>http://localhost:1313/tags/klavye/</link>
+		<description>Recent content in Klavye on Yusuf D.</description>
+		<generator>Hugo</generator>
+		<language>tr-TR</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 16 Nov 2026 10:00:00 +0300</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/klavye/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>fareyi bırakmak için ilk kısayollar</title>
+				<link>http://localhost:1313/yazilar/fareyi-birakmak/</link>
+				<pubDate>Mon, 16 Nov 2026 10:00:00 +0300</pubDate>
+				<guid>http://localhost:1313/yazilar/fareyi-birakmak/</guid>
+				<description>&lt;p&gt;Fareye uzanmak her seferinde birkaç saniye alır. Tek tek önemsiz görünür ama günde yüzlerce kez tekrarlandığında hem zaman kaybettirir hem de odağı bozar. Kısayolları öğrenmenin en iyi yolu, hepsini birden ezberlemek yerine, her gün fareyle yaptığınız bir işi seçip onun kısayolunu öğrenmektir.&lt;/p&gt;&#xA;&lt;p&gt;Tarayıcıda:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;Ctrl+T&lt;/code&gt;: yeni sekme&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;Ctrl+W&lt;/code&gt;: sekmeyi kapat&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;Ctrl+Shift+T&lt;/code&gt;: kapattığınız sekmeyi geri aç&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;Ctrl+L&lt;/code&gt;: adres çubuğuna git&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;Ctrl+F&lt;/code&gt;: sayfada ara&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Genel:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;Alt+Tab&lt;/code&gt;: pencereler arasında geç&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;Ctrl+Z&lt;/code&gt;: geri al&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Bir kısayol elinize yerleşince onu düşünmeden kullanırsınız. Sonra sıradaki işin kısayolunu öğrenirsiniz.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>mekanik klavyeye giriş</title>
+				<link>http://localhost:1313/yazilar/mekanik-klavyeye-giris/</link>
+				<pubDate>Mon, 09 Nov 2026 10:00:00 +0300</pubDate>
+				<guid>http://localhost:1313/yazilar/mekanik-klavyeye-giris/</guid>
+				<description>&lt;p&gt;Mekanik klavyede her tuşun altında ayrı bir switch bulunur. Ucuz klavyelerde (membran) ise tüm tuşlar ortak bir kauçuk katmana basar. Switch&amp;rsquo;in ayrı olması, tuşun hissini ve ömrünü doğrudan switch türüne bağlar.&lt;/p&gt;&#xA;&lt;h2 id=&#34;switch-türleri&#34;&gt;Switch türleri&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Linear:&lt;/strong&gt; Tuş baştan sona düz iner, arada bir kabarıklık ya da tık yoktur. Sessizdir, hızlı yazmaya uygundur.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Tactile:&lt;/strong&gt; Basarken hafif bir kabarıklık hissedilir. Tuşun algılandığını parmağınızdan anlarsınız.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Clicky:&lt;/strong&gt; Tactile gibidir ama ayrıca tık sesi çıkarır. Ortak ortamda rahatsız edici olabilir.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Hangisinin iyi olduğu kişiye göre değişir. Satın almadan önce switch tester ile denemek en doğrusu.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -30,7 +30,7 @@ a {
 }
 
 a:hover:not(.block):not(.not-prose) {
-  color: #f9a8d4;
+  color: #fb2c36;
 }
 
 p a,
@@ -138,19 +138,17 @@ hr {
 
 input[type="checkbox"] {
   appearance: none;
-  width: 16px;
-  height: 16px;
-  background-image: url('/checkbox.png');
-  background-repeat: no-repeat;
-  background-size: contain;
-  background-position: center;
-  margin-right: 4px;
+  width: 14px;
+  height: 14px;
+  border: 1px solid #ffffff;
+  margin-right: 6px;
   vertical-align: middle;
   cursor: pointer;
 }
 
 input[type="checkbox"]:checked {
-  background-image: url('/checked.png');
+  background-color: #fb2c36;
+  border-color: #fb2c36;
 }
 
 input[type="email"] {
@@ -173,15 +171,13 @@ ul li::before {
   content: "";
   position: absolute;
   left: 0;
-  top: 0.7em;
-  width: 8px;
-  height: 8px;
-  background-image: url('/sparkle.png');
-  background-repeat: no-repeat;
-  background-size: contain;
+  top: 1em;
+  width: 6px;
+  height: 6px;
+  background-color: #fb2c36;
 }
 
-/* hides sparkle bullets for checkbox lists */
+/* hides bullets for checkbox lists */
 ul li:has(input[type="checkbox"]) {
   padding-left: 0;
 }
@@ -214,5 +210,5 @@ nav a {
 }
 
 nav a:hover {
-  color: #f9a8d4;
+  color: #fb2c36;
 }

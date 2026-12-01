@@ -1,0 +1,26 @@
+{{- /*
+  Profil gorseli. static/profil.png dosyasi eklenirse o gosterilir,
+  yoksa asagidaki ASCII siluet kullanilir.
+*/ -}}
+{{ if fileExists "static/profil.png" }}
+<img class="avatar-foto" src="/profil.png" alt="profil fotoğrafı">
+{{ else }}
+<pre aria-hidden="true">
+<span class="d">00</span><span class="r">0</span><span class="d">0000</span><span class="b">0</span> <span class="d">0</span><span class="b">0</span><span class="d">0011</span> <span class="d">0</span> <span class="d">1</span>  <span class="b">01</span><span class="d">0110</span><span class="b">0</span>    <span class="d">11</span>
+<span class="b">1</span> <span class="d">0</span> <span class="d">00</span> <span class="d">1</span> <span class="b">0</span><span class="d">0011</span> <span class="d">0</span>   <span class="d">1</span><span class="b">1</span><span class="d">0</span><span class="b">0</span><span class="d">000</span> <span class="b">1</span>  <span class="d">110</span><span class="b">1</span>
+<span class="d">0010</span> <span class="d">0</span>  <span class="d">0</span> <span class="d">100</span><span class="e">▓▓▓▓▓▓▓▓</span> <span class="d">1</span><span class="b">01</span>   <span class="d">10</span>  <span class="d">0</span> 
+<span class="d">1</span> <span class="b">0</span><span class="d">001</span><span class="r">0</span>  <span class="d">0</span>  <span class="e">▓</span><span class="c">████████</span><span class="e">▓</span><span class="b">1</span><span class="d">1</span><span class="b">0</span>    <span class="d">00</span> <span class="b">0</span><span class="d">0</span>
+<span class="d">1000011</span> <span class="b">1</span><span class="d">1</span> <span class="e">▓</span><span class="c">██████████</span><span class="e">▓</span><span class="d">0</span>  <span class="b">1</span>  <span class="d">0</span><span class="b">0</span><span class="d">1</span><span class="b">1</span><span class="d">1</span>
+<span class="d">0101</span> <span class="d">0</span>   <span class="d">1</span><span class="e">▓</span><span class="c">████████████</span><span class="e">▓</span><span class="d">000</span><span class="b">0</span> <span class="d">110</span> <span class="b">0</span>
+<span class="d">111</span> <span class="d">00</span><span class="b">1</span> <span class="d">1</span> <span class="e">▓</span><span class="c">████████████</span><span class="e">▓</span> <span class="d">00011</span> <span class="d">0</span><span class="b">0</span><span class="d">1</span>
+<span class="d">1</span> <span class="b">1</span><span class="d">00</span> <span class="b">0</span><span class="r">1</span><span class="b">0</span>  <span class="e">▓</span><span class="c">██████████</span><span class="e">▓</span><span class="d">1</span> <span class="d">1</span> <span class="d">1</span> <span class="d">0</span><span class="b">0</span><span class="d">11</span> 
+  <span class="d">0011</span> <span class="d">110</span> <span class="d">0</span><span class="e">▓</span><span class="c">████████</span><span class="e">▓</span>   <span class="b">1</span><span class="d">0</span> <span class="d">101</span> <span class="b">1</span><span class="d">1</span>
+<span class="b">0</span><span class="d">11</span> <span class="d">110010</span> <span class="b">1</span><span class="d">0</span><span class="e">▓</span><span class="c">██████</span><span class="e">▓</span><span class="d">100</span><span class="b">1</span><span class="d">1</span>    <span class="b">0</span> <span class="d">00</span>
+<span class="d">01</span>  <span class="d">0</span><span class="b">1</span> <span class="d">11000</span> <span class="d">0</span><span class="c">██████</span><span class="d">111</span><span class="b">0</span> <span class="d">1</span><span class="b">0</span><span class="d">10</span>    <span class="d">0</span>
+<span class="d">0</span>   <span class="r">0</span><span class="d">0010</span> <span class="d">10</span> <span class="d">1</span><span class="c">██████</span> <span class="d">01</span><span class="b">0</span>  <span class="d">0</span> <span class="d">0</span> <span class="b">1</span>  <span class="d">0</span>
+<span class="d">0</span><span class="b">1</span> <span class="d">0</span> <span class="d">0001</span><span class="e">▓▓▓▓▓</span><span class="c">██████</span><span class="e">▓▓▓▓▓</span>    <span class="d">0</span><span class="r">1</span> <span class="d">1</span><span class="r">0</span>
+<span class="d">1</span> <span class="d">0</span> <span class="b">1</span> <span class="e">▓▓▓▓</span><span class="c">██████████████</span><span class="e">▓▓▓▓</span><span class="b">1</span><span class="r">1</span><span class="b">1</span><span class="d">00</span> 
+<span class="d">1</span> <span class="d">1</span><span class="r">0</span><span class="e">▓▓▓</span><span class="c">████████████████████</span><span class="e">▓▓▓</span><span class="d">11</span>  
+<span class="b">1</span> <span class="e">▓▓▓</span><span class="c">████████████████████████</span><span class="e">▓▓▓</span>  
+</pre>
+{{ end }}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Vim on Yusuf D.</title>
+		<link>http://localhost:1313/tags/vim/</link>
+		<description>Recent content in Vim on Yusuf D.</description>
+		<generator>Hugo</generator>
+		<language>tr-TR</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 28 Nov 2026 10:00:00 +0300</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/vim/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>vim: hareket ve operatörler</title>
+				<link>http://localhost:1313/yazilar/vim-hareket-ve-operatorler/</link>
+				<pubDate>Sat, 28 Nov 2026 10:00:00 +0300</pubDate>
+				<guid>http://localhost:1313/yazilar/vim-hareket-ve-operatorler/</guid>
+				<description>&lt;p&gt;Vim&amp;rsquo;in komutları ezberlenecek uzun bir liste gibi görünür. Aslında küçük bir dilbilgisi var: &lt;strong&gt;operatör + hareket&lt;/strong&gt;. Operatör ne yapılacağını, hareket nerede yapılacağını söyler. Az sayıda parçayı öğrenip hepsini birleştirebilirsiniz.&lt;/p&gt;&#xA;&lt;h2 id=&#34;hareketler&#34;&gt;Hareketler&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;h&lt;/code&gt; &lt;code&gt;j&lt;/code&gt; &lt;code&gt;k&lt;/code&gt; &lt;code&gt;l&lt;/code&gt;: sol, aşağı, yukarı, sağ&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;w&lt;/code&gt;: sonraki kelimenin başı&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;b&lt;/code&gt;: önceki kelimenin başı&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;0&lt;/code&gt;: satırın başı&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;$&lt;/code&gt;: satırın sonu&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;gg&lt;/code&gt;: dosyanın başı&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;G&lt;/code&gt;: dosyanın sonu&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;operatörler&#34;&gt;Operatörler&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;d&lt;/code&gt;: sil&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;c&lt;/code&gt;: sil ve Insert moda geç (değiştir)&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;y&lt;/code&gt;: kopyala&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;birleştirmek&#34;&gt;Birleştirmek&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;dw&lt;/code&gt;: bir kelime sil&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;d$&lt;/code&gt;: imleçten satır sonuna kadar sil&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;cw&lt;/code&gt;: kelimeyi değiştir&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;yy&lt;/code&gt;, &lt;code&gt;dd&lt;/code&gt;: operatör iki kere yazılırsa tüm satıra uygulanır&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;3dd&lt;/code&gt;: önüne sayı koyarsanız tekrar eder, burada üç satır siler&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Üç operatör ve on hareket öğrenmek, otuz ayrı komut ezberlemekten daha az iş. Yeni bir hareket öğrendiğinizde mevcut operatörlerin hepsiyle çalışır.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>vim nedir, modlar neden var</title>
+				<link>http://localhost:1313/yazilar/vim-nedir-modlar/</link>
+				<pubDate>Mon, 23 Nov 2026 10:00:00 +0300</pubDate>
+				<guid>http://localhost:1313/yazilar/vim-nedir-modlar/</guid>
+				<description>&lt;p&gt;Vim, &lt;code&gt;vi&lt;/code&gt; editörünün geliştirilmiş hali (Vi IMproved). Terminalde çalışır, fare gerektirmez. Başlangıçta herkesin takıldığı yer: açınca harflere basıyorsunuz ama yazı çıkmıyor.&lt;/p&gt;&#xA;&lt;h2 id=&#34;neden-böyle&#34;&gt;Neden böyle?&lt;/h2&gt;&#xA;&lt;p&gt;Kod yazarken zamanın büyük kısmı yeni karakter yazmakla değil, metnin içinde gezmek ve onu değiştirmekle geçer. Normal bir editörde bunun için &lt;code&gt;Ctrl&lt;/code&gt; gibi tuşları basılı tutmanız gerekir. Vim ise harfleri komut olarak kullanır. Aynı harf hem yazılsın hem komut olsun denemez. Bu yüzden ikisi ayrı &lt;strong&gt;modlara&lt;/strong&gt; bölünmüştür.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -28,8 +28,9 @@
           {{- $name = . }}
         {{- end }}
       {{- end }}
+      {{- $active := or (eq .URL $page.RelPermalink) (and (ne .URL "/") (hasPrefix $page.RelPermalink .URL)) }}
       <li>
-        <a class="text-sm"
+        <a class="text-sm{{ if $active }} aktif{{ end }}"
           {{- range $k, $v := $attrs }}
             {{- with $v }}
               {{- printf " %s=%q" $k $v | safeHTMLAttr }}

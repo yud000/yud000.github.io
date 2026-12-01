@@ -3,8 +3,7 @@
     <div class="flex-1">
       <h1 class=" py-2">{{ .Title }}</h1>
       {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
-      {{ $dateHuman := .Date | time.Format ":date_long" }}
-      <time datetime="{{ $dateMachine }}" class="block mb-4">{{ $dateHuman }}</time>
+      <time datetime="{{ $dateMachine }}" class="block mb-4">{{ .Date.Format "2006-01-02" }}</time>
       {{ .Content }}
       <div class="mt-6">
         {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
@@ -13,7 +12,7 @@
     {{ $toc := .TableOfContents }}
     {{ if and $toc (ne $toc "<nav id=\"TableOfContents\"></nav>") }}
     <div class="w-64 ml-10 toc-container">
-      <h4 class="mb-4">⋅˚₊‧ ୨ on this page ୧ ‧₊˚ ⋅</h4>
+      <h4 class="mb-4">bu sayfada</h4>
       {{ $toc }}
     </div>
     {{ end }}
