@@ -22,7 +22,7 @@ Vim'de çoğu harf, moduna bağlı olarak birden fazla işleve karşılık gelir
 - **Visual mod:** Metni seçersiniz. `v` ile girilir.
 - **Komut satırı modu:** `:` ile girilir. 
 
-## Bilmeden rahat edilmeyecek tuşlar
+## Bilmeden rahat edilmeyecek komutlar
 
 - `i`: imcelin olduğu yerden insert moda geçip yazdırır
 - `Esc`/`Ctrl+C`/Ctrl+[: Normal moda dön
