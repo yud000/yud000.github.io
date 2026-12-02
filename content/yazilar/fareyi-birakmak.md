@@ -33,7 +33,7 @@ Genel:
 - `Windows+1/2/3` : windows'da görev çubuğuna sabitlenmiş uygulamaları açmaya yarar
 - `Windows+Shift+S` : Ekran görüntüsü alma aracını getirir (alınan görüntüyü kaydetmeksizin ctrl+v ile yapıştırabilirsiniz)
 
-Alt alta bu şekil liselendiğinde göze ezberlenmesi gereken, "zahmetli" bir şey gibi gözüküyor olabilir.  
-Elbette kısayollar bunlardan ibaret değil, yüzlerce kısayol var. Ve bunlara karşın kısayollar ezberlenen şeyler değil, kullanılarak kas hafızasına alınan yardımcılardır. Haliyle akılda kalması ezberlemekle değil kullanmakla mümkündür  
+Alt alta bu şekil liselendiğinde, göze ezberlenmesi gereken "zahmetli" bir şey gibi gözüküyor olabilir. İlk bakışta bu görüş mantıklı gelse de aslında kısayolları bilinçli bir şekilde hafızada tutup kullanılan araçlar değillerdir.  
+Aksine, öğrendikten bir süre sonra kas hafızasına işleyen ve sonrasında düşünmeden kullandığımız yardımcılardır. Haliyle okumaktan çok uygulamayla zihne yerleşir ve işe yaramaya başlarlar.
 
 ctrl + t, `youtube` ctrl+enter.. deneyin :)
