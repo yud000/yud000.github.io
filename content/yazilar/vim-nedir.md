@@ -24,11 +24,11 @@ Vim'de çoğu harf, moduna bağlı olarak birden fazla işleve karşılık gelir
 
 ## Bilmeden rahat edilmeyecek komutlar
 
-- h/j/k/l : sırasıyla imleci sola/aşağıya/yukarıya/sağa götür
-- `i`: imcelin olduğu yerden insert moda geçip yazdır
-- `Esc`/`Ctrl+C`/Ctrl+[: Normal moda dön
-- `:w`: kaydet
-- `:q`: çık
-- `:wq`: kaydet ve çık
-- `:x`: kaydet ve çık
-- `:q!`: kaydetmeden çık
+- `h/j/k/l` : sırasıyla imleci sola/aşağıya/yukarıya/sağa götür
+- `i` : imcelin olduğu yerden insert moda geçip yazdır
+- `Esc`/`Ctrl+C`/Ctrl+[ : Normal moda dön
+- `:w` : kaydet
+- `:q` : çık
+- `:wq` : kaydet ve çık
+- `:x` : kaydet ve çık
+- `:q!` : kaydetmeden çık
