@@ -1,0 +1,47 @@
+{{ if .IsHome }}
+<dialog id="giris" data-gif="{{ "images/neo.gif" | relURL }}">
+  <button type="button" autofocus>[ giriş ]</button>
+  <img alt="" hidden>
+</dialog>
+
+<style>
+  #giris[open] {
+    display: grid; place-items: center;
+    width: 100vw; height: 100dvh; max-width: none; max-height: none;
+    margin: 0; padding: 0; border: 0; background: #000;
+  }
+  #giris [hidden] { display: none; }
+  #giris img { width: min(400px, 90vw); }
+  #giris button {
+    padding: .7rem 2.5rem; cursor: pointer;
+    font-family: "Fira Code", monospace;
+    color: #ff3b3b; background: #000; border: 1px solid #ff3b3b;
+  }
+  #giris button:hover { color: #000; background: #ff3b3b; }
+  html:has(#giris[open]) { overflow: hidden; }
+</style>
+
+<script>
+  (() => {
+    const perde = document.getElementById('giris');
+    const yenilendi = performance.getEntriesByType('navigation')[0]?.type === 'reload';
+    if (sessionStorage.getItem('girildi') && !yenilendi) return;
+    perde.showModal();
+    perde.onclose = () => sessionStorage.setItem('girildi', '1');
+
+    const buton = perde.querySelector('button');
+    const img = perde.querySelector('img');
+    const gif = fetch(perde.dataset.gif)
+      .then(r => r.ok ? r.blob() : Promise.reject());
+
+    buton.onclick = () => {
+      gif.then(blob => {
+        img.onload = () => setTimeout(() => perde.close(), 1940);
+        img.src = URL.createObjectURL(blob);
+        buton.hidden = true;
+        img.hidden = false;
+      }).catch(() => perde.close());
+    };
+  })();
+</script>
+{{ end }}
