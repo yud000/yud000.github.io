@@ -15,7 +15,7 @@ Bilgisayar başındaysanız mutlaka metin editörlerinde yazılar yazmşısını
 
 ## Ana modlar
 
-Vim'de çoğu harf, moduna bağlı olarak birden fazla işleve karşılık gelir. Kimi zaman siler, düzenler, yer değiştirir: Örneğin modlardan biri olan insert'deyken klavyedeki her tuş olduğu gibi ekrana yazdırılır. C yazarsanız ekrana C basılır. Fakat aynı tuşa `normal` modda basarsanız imleçten sonraki tüm karakterleri silip sizi insert moduna sokarak orayı düzenlemeinzi sağlar.
+Vim'de çoğu harf, moduna bağlı olarak birden fazla işleve karşılık gelir. Kimi zaman siler, düzenler, yer değiştirir: Örneğin modlardan biri olan insert'deyken klavyedeki her tuş olduğu gibi ekrana yazdırılır. C yazarsanız ekrana C basılır. Fakat aynı tuşa `normal` modda basarsanız satır boyunca imleçten sonraki tüm karakterleri silip sizi insert moduna sokarak orayı düzenlemeinzi sağlar.
 
 - **Normal mod:** Vim bu modda açılır. Tuşlar komuttur: gezinme, silme, kopyalama.
 - **Insert mod:** Normal bir editör gibi yazı yazarsınız. `i` ile girilir, `Esc` ile Normal moda dönülür.
